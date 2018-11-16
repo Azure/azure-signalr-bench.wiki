@@ -1,4 +1,4 @@
-# Advanced Benchmark configuration format
+# Advanced Benchmark Configuration Format
 ``` yaml
 # Define the plugin information for dynamiclly install plugin. Format: {Full class name}, {assembly name} 
 ModuleName: Plugin.Microsoft.Azure.SignalR.Benchmark.SignalRBenchmarkPlugin, Plugin.Microsoft.Azure.SignalR.Benchmark
