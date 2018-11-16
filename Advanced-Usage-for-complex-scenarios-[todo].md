@@ -48,3 +48,6 @@ Pipeline:
     Parameter.MessageSize: 40
 ...
 ```
+
+
+Full configuration is in [BenchmarkConfigurationSample](https://github.com/Azure/azure-signalr-bench/blob/SignalRServiceBenchmarkPlugin_wanl/SignalRServiceBenchmarkPlugin/plugins/Plugin.Microsoft.Azure.SignalR.Benchmark/SignalRPlugin/BenchmarkConfigurationSample.yaml).
